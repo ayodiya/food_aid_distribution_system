@@ -1,5 +1,5 @@
 {
-  "name": "bullmq-demo",
+  "name": "food_aid_distribution_system",
   "packageManager": "yarn@4.10.3",
   "type": "module",
   "scripts": {
